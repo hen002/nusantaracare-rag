@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn
+openai
+chromadb
+python-dotenv
+pydantic
+langchain-text-splitters
+pytest
+httpx
