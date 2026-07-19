@@ -519,7 +519,13 @@ API key tidak disimpan di repository.
 
 ---
 
-# 15. Kesimpulan
+# 15. Dokumentasi api endpoint
+
+https://apinusantaracare-rag.fastapicloud.dev/docs
+
+---
+
+# 16. Kesimpulan
 
 NusantaraCare GenAI RAG Assistant menyediakan sistem pencarian dokumen berbasis AI yang:
 
